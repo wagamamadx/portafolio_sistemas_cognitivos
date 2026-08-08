@@ -1,6 +1,6 @@
 # Portafolio — Sistemas cognitivos aplicados a industria
 
-Siete proyectos en Python explorando distintas piezas de lo que necesita un sistema
+Proyectos en Python explorando distintas piezas de lo que necesita un sistema
 cognitivo empresarial real: procesamiento de lenguaje natural, embeddings, grafos de
 conocimiento, razonamiento, y todo lo que hace falta para que algo así sobreviva en
 producción, no solo en un notebook.
